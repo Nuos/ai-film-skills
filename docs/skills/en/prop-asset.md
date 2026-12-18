@@ -49,6 +49,7 @@ A prop reference task and contract with overall form plus useful structural deta
 4. Choose the necessary views or state plates and compile a platform-aware generation task.
 5. Run the module checklist and create the machine-readable asset contract.
 6. For text-only delivery, pixel checks remain not_evaluated. Actual image failures are rework; only explicit human review can approve an asset.
+7. A change in function, identification or continuity makes a prop critical. Verify authorized originals and visible faces against the required version. Separate catalog, authoring and actual input. Request missing views or return insufficient slots before dependent sign-off or generation.
 
 <!-- contract:returns -->
 ## 6. Return, rework, and rollback

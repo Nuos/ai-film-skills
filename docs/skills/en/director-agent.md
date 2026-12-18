@@ -46,6 +46,7 @@ A script, diagnosis, treatment or pre-storyboard design; when explicitly request
 4. Build the visual idea, actor actions, sound, time, editing, theme, and subtext from the causal reading.
 5. Review the actual screenplay, disclose the isolation level, repair the earliest upstream failure, and deliver the requested readable artifact first. Compile a separate AI-execution layer only when explicitly needed.
 6. Pass selected spatial, visual, environment and filming conditions into the director handoff. Compare material frame relationships at consequential open choices and preserve them during compilation.
+7. Before final boards, try substituting a lookalike or changing count, shape or working end. If action, recognition or continuity breaks, record the prop ID, source beat, class, count, geometry and contact in critical_retention. Separate scripted facts from staged choices. Trace support and holder across cuts. An unseen device heard as audio only or incidental dressing needs no new visual lock. Return missing action evidence to direction. For critical objects verify the approved original, version, allowed use and visible working faces with the asset owner. Keep drafts but hold dependent sign-off and generation for missing evidence.
 
 <!-- contract:returns -->
 ## 6. Return, rework, and rollback

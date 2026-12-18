@@ -1656,6 +1656,10 @@
         {
           "en": "Pass selected spatial, visual, environment and filming conditions into the director handoff. Compare material frame relationships at consequential open choices and preserve them during compilation.",
           "zh-CN": "将已选空间、视觉、环境和拍摄条件传入导演交接；重要开放选择比较具体画框关系，编译保留选中决定。"
+        },
+        {
+          "en": "Before final boards, try substituting a lookalike or changing count, shape or working end. If action, recognition or continuity breaks, record the prop ID, source beat, class, count, geometry and contact in critical_retention. Separate scripted facts from staged choices. Trace support and holder across cuts. An unseen device heard as audio only or incidental dressing needs no new visual lock. Return missing action evidence to direction. For critical objects verify the approved original, version, allowed use and visible working faces with the asset owner. Keep drafts but hold dependent sign-off and generation for missing evidence.",
+          "zh-CN": "交板前替换同形物，检查类别、数量、形制、工作端是否影响动作、识别和接戏。按原文定位锁关键物及接触，核实原件、版本、授权和可见面，缺证暂缓依赖项。纯画外声不增设物件。"
         }
       ]
     },
@@ -1715,6 +1719,10 @@
         {
           "en": "Choose focal length, optical category, viewing position, focus and motion together. Distinguish ordinary macro, wide probe and fixed-angle periscope, split diopters, tilt/shift and cinema zoom; preserve known mechanical limits and user-locked shots.",
           "zh-CN": "联合选择焦距、光学类别、观察位置、焦点与运动；区分普通微距、广角探针、固定视向潜望、分焦、移轴和电影变焦，保留真实机械边界及用户锁定镜头。"
+        },
+        {
+          "en": "For critical props trace the same ID, count, working end, holder, support and orientation from entry through action to exit across cuts. Return unsupported resets or hand changes to blocking. Verify authorized originals before sign-off and preserve required slots.",
+          "zh-CN": "交板前把同形异用会破坏动作、识别或接戏的物件记入 critical_retention。沿稳定 ID 从上镜落幅、本镜开场、每段动作到下一接点核对类别、数量、形制、工作端、持手、承托和朝向。换手、复位或离画变化须能定位原文或获准调度，缺因退最早的调度决定。保持操作面朝使用者，不为证明细节翻给镜头。关键物缺同版获准原件或缺必要可见面时，列出镜段和补图责任人，暂缓正式交板与依赖送模，草稿照常。编写参考不自动占图槽，必要实附图无位时退附件方案，不挤占既定参考。"
         }
       ]
     },
@@ -1854,7 +1862,13 @@
           "en": "Fixed v1.4.0 release snapshot. Check the archive manifest and Skill version; experimental status is unchanged.",
           "zh-CN": "v1.4.0固定发布快照。请核对归档清单与技能版本；实验状态保持。"
         }
-      }
+      },
+      "extra_workflow": [
+        {
+          "en": "A change in function, identification or continuity makes a prop critical. Verify authorized originals and visible faces against the required version. Separate catalog, authoring and actual input. Request missing views or return insufficient slots before dependent sign-off or generation.",
+          "zh-CN": "交板前按原文事件与同一资产 ID 试换类别、数量、形制或工作端。若动作无法执行、身份难辨或跨镜接续改变，列为关键道具。外观相似不能替代功能，普通背景物或只有声音的画外设备不据此升格。打开同版定妆原件，核对归属、批准用途、实际可见面与握持、支撑、操作方向。缺证时由道具负责人注明受影响镜段、缺哪一面及用途，补拍或制作同版整体与必要细节，复核授权后再正式交板和送模。缺剧情依据先退导演。资产建档、编写参考、实际附件分别裁定。仅需编写时不加图，实附须有本镜必要性与授权。必要图槽不足退附件方案，保留已有必要人物和场景图，独立草稿可继续。"
+        }
+      ]
     },
     {
       "name": "cyberpunk-design",

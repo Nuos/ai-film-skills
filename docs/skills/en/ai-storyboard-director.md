@@ -53,6 +53,7 @@ Creative shot ideas, a readable storyboard or copy-ready prompts, according to t
 10. Store selected frame decisions, critical retention items and adopted motion phases in optional schema-1 records. The library and memory checks do not prove model execution or taste.
 11. Use the default video prompt order: task, visual style, subjects, scene state, emotional goal, segmented script; append an unnumbered negative prompt. The first two modules reinforce one coherent imaging direction.
 12. Choose focal length, optical category, viewing position, focus and motion together. Distinguish ordinary macro, wide probe and fixed-angle periscope, split diopters, tilt/shift and cinema zoom; preserve known mechanical limits and user-locked shots.
+13. For critical props trace the same ID, count, working end, holder, support and orientation from entry through action to exit across cuts. Return unsupported resets or hand changes to blocking. Verify authorized originals before sign-off and preserve required slots.
 
 <!-- contract:returns -->
 ## 6. Return, rework, and rollback
